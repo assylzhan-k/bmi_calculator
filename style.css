@@ -1,11 +1,8 @@
-
-/* General styles */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
-
 body {
     font-family: Arial, sans-serif;
     background: linear-gradient(135deg, #667eea, #764ba2);
@@ -15,8 +12,6 @@ body {
     align-items: center;
     padding: 20px;
 }
-
-/* Main container */
 .container {
     background: white;
     padding: 40px;
@@ -26,18 +21,14 @@ body {
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
     text-align: center;
 }
-
 h1 {
     color: #333;
     margin-bottom: 15px;
 }
-
 p {
     color: #777;
     margin-bottom: 30px;
 }
-
-/* Form */
 label {
     display: block;
     text-align: left;
@@ -45,7 +36,6 @@ label {
     color: #333;
     font-weight: bold;
 }
-
 input {
     width: 100%;
     padding: 12px;
@@ -54,7 +44,6 @@ input {
     border-radius: 8px;
     font-size: 16px;
 }
-
 button {
     width: 100%;
     padding: 14px;
@@ -65,44 +54,32 @@ button {
     font-size: 16px;
     cursor: pointer;
 }
-
 button:hover {
     background: #5266cc;
 }
-
-/* Result page */
 .result-card h1 {
     margin-bottom: 20px;
 }
-
 .bmi-value {
     font-size: 55px;
     font-weight: bold;
     margin: 25px 0;
 }
-
 .result-card h2 {
     margin-bottom: 20px;
 }
-
-/* BMI category colors */
 .underweight {
     color: #3498db;
 }
-
 .normal {
     color: #27ae60;
 }
-
 .overweight {
     color: #e6a817;
 }
-
 .obese {
     color: #e74c3c;
 }
-
-/* Calculate again button */
 .back-button {
     display: inline-block;
     margin-top: 15px;
@@ -113,17 +90,13 @@ button:hover {
     border-radius: 8px;
     font-weight: bold;
 }
-
 .back-button:hover {
     background: #5266cc;
 }
-
-/* Responsive design */
 @media (max-width: 480px) {
     .container {
         padding: 25px;
     }
-
     .bmi-value {
         font-size: 45px;
     }
