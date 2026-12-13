@@ -1,11 +1,9 @@
-# BMI Calculator with Routing in Node.js
-
-## 1. Student Information
+# BMI Calculator with Node.js
 
 - **Name:** Assylzhan Kishibayeva
 - **Group:** SE-2512
 
-## 2. Project Description
+## 2. Description
 
 The BMI Calculator is a web application developed using Node.js and Express.js. Its main purpose is to calculate a user's Body Mass Index (BMI) based on their weight and height.
 
